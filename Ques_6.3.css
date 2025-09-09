@@ -1,0 +1,35 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+  }
+  .navbar {
+    background: #d93025;
+    color: white;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+  }
+  .container {
+    display: flex;
+  }
+  .sidebar {
+    width: 200px;
+    background: #f1f3f4;
+    padding: 20px;
+  }
+  .sidebar button {
+    background: #d93025;
+    color: white;
+    border: none;
+    padding: 10px;
+    margin-bottom: 10px;
+    cursor: pointer;
+  }
+  .emails {
+    flex: 1;
+    padding: 20px;
+  }
+  .email {
+    padding: 10px;
+    border-bottom: 1px solid #ccc;
+  }
